@@ -1,0 +1,117 @@
+[
+  {
+    "id": "impact-analyzer",
+    "stationCode": "SVC-01",
+    "name": "Impact Analyzer",
+    "subtitle": "Hybrid change impact and risk analysis across codebase snapshots.",
+    "status": "FULL STACK · ML",
+    "problem": "Manually reviewing changes between two codebase versions makes it difficult to see which downstream files depend on each modified file, gauge defect risk, and prioritize testing.",
+    "built": "Built a full-stack app with a React/Vite frontend, Node/Express backend, and Python Flask ML service. It compares two ZIP snapshots, parses source with Babel AST to build a dependency graph, traces direct and indirect dependents using BFS traversal, and combines that impact with code churn and a HistGradientBoosting defect prediction model to output per-file risk scores and testing recommendations.",
+    "tech": ["React", "Vite", "Node.js", "Express", "Babel", "Python", "Flask", "scikit-learn"],
+    "result": "Trained a HistGradientBoosting model on about 176K commits with a time-based split (test ROC-AUC 0.87, F1 0.54). Found and fixed data leakage in threshold tuning and made the data splits deterministic.",
+    "links": {
+      "live": "",
+      "github": "https://github.com/sivadharshini-embermuse/Hybrid_system_version_2"
+    },
+    "accent": "electric",
+    "architecture": {
+      "nodes": [
+        { "id": "ui", "label": "React + Vite", "sub": "ZIP Diff UI", "x": 80, "y": 110, "tone": "electric" },
+        { "id": "node", "label": "Node / Express", "sub": "Babel AST + BFS", "x": 275, "y": 110, "tone": "electric" },
+        { "id": "ml", "label": "Flask ML API", "sub": "scikit-learn", "x": 485, "y": 55, "tone": "warm" },
+        { "id": "out", "label": "Risk Report", "sub": "Scores & Tests", "x": 485, "y": 175, "tone": "warm" }
+      ],
+      "edges": [
+        { "from": "ui", "to": "node", "label": "2 ZIP Snapshots" },
+        { "from": "node", "to": "ml", "label": "Churn + Features" },
+        { "from": "ml", "to": "out", "label": "Risk Score" },
+        { "from": "node", "to": "out", "label": "BFS Dependents" }
+      ]
+    }
+  },
+  {
+    "id": "aiml-lab-attendance",
+    "stationCode": "SVC-02",
+    "name": "AIML Lab Attendance System",
+    "subtitle": "Replaces manual lab attendance with an automated check-in/out web app.",
+    "status": "LIVE APP",
+    "problem": "Manual lab attendance tracking makes student check-ins, time logging, usage calculation, and administrator monitoring slow and error-prone.",
+    "built": "Built an automated check-in/out web application featuring automatic time recording and usage calculation, real-time cloud monitoring for administrators, and a streamlined authentication process for students.",
+    "tech": ["React.js", "Node.js", "Supabase", "CSS"],
+    "result": "Replaced manual attendance sheets with automated check-in/out tracking and real-time cloud visibility for administrators.",
+    "links": {
+      "live": "https://aiml-lab-attendance-system-wfuz.vercel.app/",
+      "github": "https://github.com/sivadharshini-embermuse"
+    },
+    "accent": "warm",
+    "architecture": {
+      "nodes": [
+        { "id": "student", "label": "Student UI", "sub": "React.js + CSS", "x": 80, "y": 110, "tone": "electric" },
+        { "id": "api", "label": "Auth & API", "sub": "Node.js", "x": 275, "y": 110, "tone": "electric" },
+        { "id": "admin", "label": "Admin Monitor", "sub": "Real-time View", "x": 275, "y": 215, "tone": "warm" },
+        { "id": "cloud", "label": "Supabase", "sub": "Cloud Database", "x": 485, "y": 110, "tone": "warm" }
+      ],
+      "edges": [
+        { "from": "student", "to": "api", "label": "Check-in / out" },
+        { "from": "api", "to": "cloud", "label": "Time & Usage" },
+        { "from": "cloud", "to": "admin", "label": "Live Sync" }
+      ]
+    }
+  },
+  {
+    "id": "ecommerce-application",
+    "stationCode": "SVC-03",
+    "name": "E-commerce Application",
+    "subtitle": "A full-stack e-commerce platform for seamless online shopping.",
+    "status": "FULL STACK",
+    "problem": "Shoppers need a smooth, mobile-friendly storefront with reliable product discovery, search filtering, and a secure checkout workflow.",
+    "built": "Built a full-stack e-commerce platform with responsive design for mobile and desktop, a robust product catalog and search filtering, secure checkout flows, and API testing verified with Postman.",
+    "tech": ["React.js", "Node.js", "Tailwind", "MongoDB"],
+    "result": "Delivered an end-to-end responsive shopping experience backed by MongoDB and verified REST APIs.",
+    "links": {
+      "live": "",
+      "github": "https://github.com/sivadharshini-embermuse"
+    },
+    "accent": "electric",
+    "architecture": {
+      "nodes": [
+        { "id": "ui", "label": "Storefront UI", "sub": "React + Tailwind", "x": 80, "y": 110, "tone": "electric" },
+        { "id": "api", "label": "REST API", "sub": "Node.js", "x": 275, "y": 110, "tone": "electric" },
+        { "id": "postman", "label": "API Testing", "sub": "Postman Suite", "x": 480, "y": 55, "tone": "warm" },
+        { "id": "mongo", "label": "MongoDB", "sub": "Product Catalog", "x": 480, "y": 175, "tone": "warm" }
+      ],
+      "edges": [
+        { "from": "ui", "to": "api", "label": "Search & Checkout" },
+        { "from": "api", "to": "mongo", "label": "Query / Save" },
+        { "from": "postman", "to": "api", "label": "Verify" }
+      ]
+    }
+  },
+  {
+    "id": "restaurant-website",
+    "stationCode": "SVC-04",
+    "name": "Restaurant Website",
+    "subtitle": "A modern online presence for a local restaurant (Savor Street).",
+    "status": "RESPONSIVE WEB",
+    "problem": "A local restaurant needed an inviting, mobile-friendly website where customers can explore the menu effortlessly and reserve tables online.",
+    "built": "Built a modern, fully responsive website featuring an interactive menu display with category filtering, an integrated online table reservation system, and consistent layouts across all devices.",
+    "tech": ["HTML", "CSS", "JavaScript", "Bootstrap"],
+    "result": "Provided a polished digital storefront with interactive menu filtering and online table reservations.",
+    "links": {
+      "live": "",
+      "github": "https://github.com/sivadharshini-embermuse"
+    },
+    "accent": "warm",
+    "architecture": {
+      "nodes": [
+        { "id": "guest", "label": "Guest Browser", "sub": "Mobile / Desktop", "x": 80, "y": 110, "tone": "electric" },
+        { "id": "menu", "label": "Menu Filter", "sub": "JavaScript", "x": 280, "y": 110, "tone": "electric" },
+        { "id": "reserve", "label": "Reservation UI", "sub": "Bootstrap Forms", "x": 485, "y": 110, "tone": "warm" }
+      ],
+      "edges": [
+        { "from": "guest", "to": "menu", "label": "Filter Category" },
+        { "from": "menu", "to": "reserve", "label": "Book Table" }
+      ]
+    }
+  }
+]

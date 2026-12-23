@@ -1,0 +1,44 @@
+[
+  {
+    "id": "row_001",
+    "type": "experience",
+    "role": "Web Development Intern",
+    "org": "Macx Technologies",
+    "location": "",
+    "period": "Internship",
+    "summary": "Hands-on web development internship building responsive web interfaces and practicing real-world development workflows.",
+    "highlights": [
+      "Worked on practical web development tasks with a focus on clarity, responsiveness, and ownership.",
+      "Collaborated effectively to deliver clean, working features under deadline."
+    ],
+    "tags": ["HTML", "CSS", "JavaScript", "Web Development"]
+  },
+  {
+    "id": "row_002",
+    "type": "experience",
+    "role": "Coder's Club Lead & Web Dev Mentor",
+    "org": "IFET College of Engineering",
+    "location": "",
+    "period": "2023 – 2027",
+    "summary": "Run the college Coder's Club and train fellow students in web development fundamentals.",
+    "highlights": [
+      "Guided peers through hands-on HTML, CSS, JavaScript, and project building.",
+      "Strengthened mentorship, leadership, and collaborative teamwork skills."
+    ],
+    "tags": ["Mentorship", "Web Development", "Leadership"]
+  },
+  {
+    "id": "row_003",
+    "type": "education",
+    "role": "B.Tech — AI & ML Specialization",
+    "org": "IFET College of Engineering",
+    "location": "",
+    "period": "2023 – 2027",
+    "summary": "Undergraduate degree specializing in Artificial Intelligence & Machine Learning while actively developing full-stack web projects from scratch.",
+    "highlights": [
+      "Combining AI & ML foundations with practical full-stack engineering.",
+      "Expected graduation: 2027."
+    ],
+    "tags": ["AI & ML", "Python", "MySQL", "Full Stack"]
+  }
+]

@@ -1,0 +1,53 @@
+{
+  "displayName": "SIVADHARSHINI J",
+  "name": "Sivadharshini J",
+  "role": "Full Stack Developer",
+  "tagline": "I'm an adaptable, fast-learning professional who brings creativity, clarity, and ownership to every task. I thrive under pressure, collaborate with ease, and stay committed to delivering standout results.",
+  "location": "Cuddalore, India",
+  "availability": "Open to Full-Time · Class of 2027",
+  "email": "sivadharshini266@gmail.com",
+  "photoUrl": "/profile.jpeg",
+  "resumeUrl": "/Resume.pdf",
+  "socials": {
+    "github": "https://github.com/sivadharshini-embermuse",
+    "linkedin": "https://www.linkedin.com/in/sivadharshini-jayachandran/",
+    "website": ""
+  },
+  "heroMeta": {
+    "requestMethod": "GET",
+    "requestPath": "/api/profile",
+    "statusLabel": "BROWSER LAYER · READY"
+  },
+  "introPanels": [
+    {
+      "id": "panel-identity",
+      "index": "01",
+      "label": "IDENTITY.TSX",
+      "title": "AI & ML foundation, full-stack builder at heart.",
+      "body": "I'm a B.Tech student specializing in AI & ML (2023–2027) with a strong interest in full-stack development. I enjoy building real projects from scratch and exploring new AI tools that help me work smarter and finish tasks faster.",
+      "accent": "electric"
+    },
+    {
+      "id": "panel-community",
+      "index": "02",
+      "label": "CODERS_CLUB.SPEC",
+      "title": "Experimenting, solving problems, and mentoring peers.",
+      "body": "Coding is something I genuinely vibe with — I love experimenting, solving problems, and constantly improving my skills. I also run a coder's club in college where I train students in web development, which has helped me grow as a mentor and team player.",
+      "accent": "warm"
+    },
+    {
+      "id": "panel-principles",
+      "index": "03",
+      "label": "MINDSET.MD",
+      "title": "Creativity, clarity, and ownership.",
+      "body": "Always excited to learn, create, and bring ideas to life through technology — adaptable under pressure and committed to delivering thoughtful, working software.",
+      "accent": "electric",
+      "highlights": [
+        "Building full-stack web apps from scratch",
+        "Training students in web development at college Coder's Club",
+        "Exploring AI tools to build smarter and faster"
+      ]
+    }
+  ],
+  "recruiterSummary": "B.Tech AI & ML undergraduate at IFET College of Engineering (2023–2027) focused on full-stack web development with React.js, Node.js, JavaScript, Python, MySQL, and MongoDB. Former Web Development Intern at Macx Technologies and leader of the college Coder's Club, passionate about building clean, real-world web applications from scratch."
+}

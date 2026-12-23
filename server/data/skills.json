@@ -1,0 +1,186 @@
+[
+  {
+    "slug": "react",
+    "name": "React.js",
+    "category": "frontend",
+    "method": "GET",
+    "endpoint": "/api/skills/react",
+    "summary": "Building responsive, component-driven interfaces and interactive full-stack frontends.",
+    "tools": ["React.js", "JavaScript", "Tailwind CSS", "CSS"],
+    "usedIn": [
+      {
+        "projectId": "impact-analyzer",
+        "projectName": "Impact Analyzer",
+        "context": "Built the React + Vite frontend for uploading ZIP snapshots and exploring dependency risk scores."
+      },
+      {
+        "projectId": "aiml-lab-attendance",
+        "projectName": "AIML Lab Attendance System",
+        "context": "Built the automated check-in/out frontend and real-time cloud monitoring interface."
+      },
+      {
+        "projectId": "ecommerce-application",
+        "projectName": "E-commerce Application",
+        "context": "Developed the responsive storefront, product catalog, search filtering, and checkout UI."
+      }
+    ],
+    "highlights": [
+      "Reusable component architecture for dashboards and storefronts",
+      "Mobile-first responsive layouts paired with CSS and Tailwind"
+    ]
+  },
+  {
+    "slug": "nodejs",
+    "name": "Node.js",
+    "category": "backend",
+    "method": "GET",
+    "endpoint": "/api/skills/nodejs",
+    "summary": "Powering REST APIs, authentication flows, and cloud-backed full-stack web applications.",
+    "tools": ["Node.js", "Express", "Babel AST", "REST APIs", "Postman"],
+    "usedIn": [
+      {
+        "projectId": "impact-analyzer",
+        "projectName": "Impact Analyzer",
+        "context": "Built the Express backend for Babel AST dependency graph parsing and BFS traversal."
+      },
+      {
+        "projectId": "aiml-lab-attendance",
+        "projectName": "AIML Lab Attendance System",
+        "context": "Handled automated time recording, usage calculation, and streamlined student auth flows."
+      },
+      {
+        "projectId": "ecommerce-application",
+        "projectName": "E-commerce Application",
+        "context": "Built backend endpoints for catalog queries and checkout workflows, tested with Postman."
+      }
+    ],
+    "highlights": [
+      "Structured API workflows verified end-to-end with Postman",
+      "Seamless integration with Supabase and MongoDB"
+    ]
+  },
+  {
+    "slug": "javascript",
+    "name": "JavaScript",
+    "category": "frontend",
+    "method": "GET",
+    "endpoint": "/api/skills/javascript",
+    "summary": "Core language across interactive client logic, DOM filtering, and full-stack web apps.",
+    "tools": ["ES6+", "DOM Manipulation", "Async/Await", "Fetch API"],
+    "usedIn": [
+      {
+        "projectId": "restaurant-website",
+        "projectName": "Restaurant Website",
+        "context": "Implemented interactive menu category filtering and the online table reservation flow."
+      },
+      {
+        "projectId": "ecommerce-application",
+        "projectName": "E-commerce Application",
+        "context": "Powered dynamic product search, filtering, and cart/checkout interactions."
+      }
+    ],
+    "highlights": [
+      "Clean asynchronous data handling across client and server",
+      "Interactive UI features taught to peers at the college Coder's Club"
+    ]
+  },
+  {
+    "slug": "html",
+    "name": "HTML",
+    "category": "frontend",
+    "method": "GET",
+    "endpoint": "/api/skills/html",
+    "summary": "Semantic, accessible markup forming the foundation of responsive web experiences.",
+    "tools": ["HTML5", "Semantic Layout", "Forms"],
+    "usedIn": [
+      {
+        "projectId": "restaurant-website",
+        "projectName": "Restaurant Website",
+        "context": "Structured menu displays, category sections, and the online reservation form."
+      }
+    ],
+    "highlights": [
+      "Accessible forms and clean document structure",
+      "Core web foundation taught during Coder's Club sessions"
+    ]
+  },
+  {
+    "slug": "css",
+    "name": "CSS",
+    "category": "frontend",
+    "method": "GET",
+    "endpoint": "/api/skills/css",
+    "summary": "Crafting modern, responsive layouts across mobile and desktop screens.",
+    "tools": ["CSS3", "Tailwind CSS", "Bootstrap", "Flexbox / Grid"],
+    "usedIn": [
+      {
+        "projectId": "aiml-lab-attendance",
+        "projectName": "AIML Lab Attendance System",
+        "context": "Styled the clean attendance workflow and administrator monitoring interface."
+      },
+      {
+        "projectId": "restaurant-website",
+        "projectName": "Restaurant Website",
+        "context": "Delivered a fully responsive design across mobile, tablet, and desktop."
+      }
+    ],
+    "highlights": [
+      "Comfortable with vanilla CSS, Tailwind CSS, and Bootstrap",
+      "Responsive layout systems focused on clarity and readability"
+    ]
+  },
+  {
+    "slug": "mongodb",
+    "name": "MongoDB",
+    "category": "database",
+    "method": "GET",
+    "endpoint": "/api/skills/mongodb",
+    "summary": "Flexible document storage for product catalogs, users, and full-stack web applications.",
+    "tools": ["MongoDB", "Document Modeling", "CRUD APIs"],
+    "usedIn": [
+      {
+        "projectId": "ecommerce-application",
+        "projectName": "E-commerce Application",
+        "context": "Persisted product catalog data and supported search filtering and checkout operations."
+      }
+    ],
+    "highlights": [
+      "Integrated with Node.js backends for dynamic full-stack apps",
+      "Document structures designed for fast catalog reads and filtering"
+    ]
+  },
+  {
+    "slug": "mysql",
+    "name": "MySQL",
+    "category": "database",
+    "method": "GET",
+    "endpoint": "/api/skills/mysql",
+    "summary": "Relational database modeling, structured tables, and SQL querying.",
+    "tools": ["MySQL", "SQL Queries", "Relational Schemas"],
+    "usedIn": [],
+    "highlights": [
+      "Relational schema design, joins, and structured data management",
+      "Applied alongside AI & ML and full-stack coursework"
+    ]
+  },
+  {
+    "slug": "python",
+    "name": "Python",
+    "category": "ai-ml",
+    "method": "GET",
+    "endpoint": "/api/skills/python",
+    "summary": "Primary language for AI & ML services, defect prediction modeling, and rapid prototyping.",
+    "tools": ["Python", "Flask", "scikit-learn", "HistGradientBoosting"],
+    "usedIn": [
+      {
+        "projectId": "impact-analyzer",
+        "projectName": "Impact Analyzer",
+        "context": "Built the Flask ML service and trained a HistGradientBoosting model on ~176K commits (test ROC-AUC 0.87, F1 0.54) with deterministic splits and fixed threshold leakage."
+      }
+    ],
+    "highlights": [
+      "Used throughout B.Tech AI & ML specialization (IFET College of Engineering)",
+      "Exploring modern AI tools to work smarter and accelerate development"
+    ]
+  }
+]
